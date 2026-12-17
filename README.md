@@ -5,6 +5,8 @@ What could be useful for you:
 **Algorithms:**
 
 - [Til](https://github.com/lbvf50mobile/til) - 2019-2025 Leetcode Grit. Diary with code and text description of a solution.
+- The Sequence Diagram from 2018 explaining the private/public keys usage Algorithm.  
+![private/pulic keys Sequence Diagram](2018.jpg)
 
 **UNIX:**
 
