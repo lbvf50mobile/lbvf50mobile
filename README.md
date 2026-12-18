@@ -27,6 +27,8 @@ What could be useful for you:
 
 **Infographics:**
 
-- The Sequence Diagram from 2018 explaining the private/public keys usage Algorithm.  Described **Assymetric Encription** and **Digital Signature**: two cases of using private/public keys to share data.
-- ![private/pulic keys Sequence Diagram; Assymetric Encription and Digital
+- The Sequence Diagram from 2018 explaining the private/public keys usage Algorithm.  Described **Assymetric Encription** and **Digital Signature**: two cases of using private/public keys to share data:
+
+
+![private/pulic keys Sequence Diagram; Assymetric Encription and Digital
 Signature.](2018.jpg)
